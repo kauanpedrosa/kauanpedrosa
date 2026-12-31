@@ -1,35 +1,42 @@
-# 🏄‍♂️ Kauan Pedrosa M. Da Silva
+# Olá, eu sou o Kauan Pedrosa 👋
 
-**`Web Developer and Front-End Developer`**
+**Desenvolvedor de Software Júnior · Python · Front-end · AWS**
 
-Meu nome é Kauan e tenho 20 anos e sou de São Paulo. Meu Ensino Médio foi concluido em 2023 na ETEC com o curso de eletrônica. Atualmente estou cursando Analise e Desenvolvimento de Sistemas
-na faculdade Impacta e estou comprometido com o desenvolvimento profissional, encaro desafios como oportunidades para ampliar meus conhecimentos e aprimorar minhas habilidades. Tenho um forte interesse por tecnologia e inovação, e meu objetivo é construir uma trajetória de sucesso por meio da dedicação e evolução constante.
+*Junior Software Developer based in São Paulo, Brazil, with advanced English.*
 
----
+Sou desenvolvedor júnior de São Paulo, com formação em Análise e Desenvolvimento de Sistemas pela Faculdade Impacta (2026). Estou buscando minha primeira oportunidade na área, em modelo híbrido ou presencial em São Paulo, ou remoto para todo o Brasil.
 
-### 🧰 Languages and Tools
+Gosto de construir projetos completos, do problema até a entrega, e de documentar o que fiz para que qualquer pessoa consiga entender, executar e avaliar o resultado. É assim que venho aprendendo: com código publicado, demos no ar e READMEs que explicam as decisões.
 
-<img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img align="left" alt="HTML" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
-<img align="left" alt="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
-<img align="left" alt="JavaScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
-<img align="left" alt="GitHub" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-<img align="left" alt="React" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+## Stack
 
-<br />
+![Python](https://img.shields.io/badge/Python-2563EB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-2563EB?style=flat&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-2563EB?style=flat&logo=react&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-2563EB?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-2563EB?style=flat&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-2563EB?style=flat&logo=git&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-2563EB?style=flat)
+![SQLite](https://img.shields.io/badge/SQLite-2563EB?style=flat&logo=sqlite&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-2563EB?style=flat&logo=amazonaws&logoColor=white)
 
-#
+## Projetos em destaque
 
-### 📊 Statistics
+| Projeto | O que é | Links |
+| --- | --- | --- |
+| **Portfólio bilíngue** | Meu portfólio profissional em português e inglês, responsivo e acessível, feito com HTML, CSS e JavaScript. | [Demo](https://kauanpedrosa.github.io/bilingual-portfolio/) · [Código](https://github.com/kauanpedrosa/bilingual-portfolio) |
+| **API Explorer** | Ferramenta no navegador para testar APIs REST e ver status HTTP, tempo de resposta e JSON formatado. | [Demo](https://kauanpedrosa.github.io/api-explorer/) · [Código](https://github.com/kauanpedrosa/api-explorer) |
+| **Python Pipeline** | Pipeline que valida registros JSON com regex e grava em SQLite, tratando duplicados de forma idempotente, com testes. | [Código](https://github.com/kauanpedrosa/python-pipeline) |
 
-<p>
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=kauanpedrosa&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
+## Um pouco mais sobre mim
 
-</p>
+- Inglês avançado, o que me permite estudar documentação, acompanhar comunidades e trabalhar com times internacionais.
+- Interesse em desenvolvimento web e em automação com Python, sempre com atenção a código legível e bem testado.
+- Aberto a oportunidades júnior, estágio ou trainee em desenvolvimento de software.
 
-#
+## Contato
+
+A melhor forma de falar comigo é pelo LinkedIn. Meu portfólio reúne os projetos acima com mais detalhes.
+
+- 🌐 Portfólio: https://kauanpedrosa.github.io/bilingual-portfolio/
+- 💼 LinkedIn: https://www.linkedin.com/in/kauanpedrosa
